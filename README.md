@@ -1,4 +1,4 @@
-# Windy (windy)
+# Windy
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,97 +66,119 @@
 
 Windy.com is a weather visualization platform serving high-resolution forecast models, animated weather maps, and a global webcam network. The Windy API exposes three developer products - a Point Forecast API for multi-model numerical weather data at a coordinate, an embeddable Map Forecast API based on Leaflet, and a Webcams API for the world's largest webcam repository.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/windy/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/windy/refs/heads/main/apis.yml)
+**Areas:** Weather · Forecast · Maps · Webcams · Visualization
 
-## Tags
+## Windy on APIs.io
 
-- Weather
-- Forecast
-- Maps
-- Webcams
-- Visualization
+Everything profiled for Windy is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/windy/](https://apis.io/providers/windy/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (2)
 
-- **Created:** 2026-06-21
-- **Modified:** 2026-06-21
+- [Windy Point Forecast API](https://apis.io/apis/windy/windy-point-forecast-api/) — The Point Forecast API from Windy — 1 operation(s) for point forecast.
+- [Windy Webcams API](https://apis.io/apis/windy/windy-webcams-api/) — The Webcams API from Windy — 2 operation(s) for webcams.
 
-## APIs
+### Published properties
 
-### Windy Point Forecast API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-A single POST endpoint that returns multi-model numerical weather forecast data (temperature, wind, precipitation, clouds, pressure, waves, air quality and more) for a latitude/longitude across weather, sea, and air-quality models such as GFS, ICON, AROME, NAM, and CAMS.
+#### Agentic access (1)
 
-- **Human URL:** [https://api.windy.com/point-forecast/docs](https://api.windy.com/point-forecast/docs)
-- **Base URL:** `https://api.windy.com/api/point-forecast/v2`
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Tags
+- [Windy Agentic Access](https://apis.io/agentic-access/windy/windy-agentic-access/)
 
-- Weather
-- Forecast
-- Point Forecast
-- Numerical Weather Prediction
+#### Collections (3)
 
-#### Properties
+Postman and Open Collection request collections.
 
-- [Documentation](https://api.windy.com/point-forecast/docs)
-- [OpenAPI](openapi/windy-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/windy.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/windy.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Windy API](https://apis.io/collections/windy/open-windy/)
+- [Windy Point Forecast API](https://apis.io/collections/windy/open-windy-point-forecast-api/)
+- [Windy Point Forecast Webcams API](https://apis.io/collections/windy/open-windy-webcams-api/)
 
-### Windy Map Forecast API
+#### Security (3)
 
-An embeddable JavaScript map library based on Leaflet 1.4.x that renders animated Windy weather layers, particles, isolines, and interactive controls in a web or mobile app, bootstrapped from libBoot.js and configured with a Windy API key.
+Authentication, trust centre, and vulnerability disclosure.
 
-- **Human URL:** [https://api.windy.com/map-forecast/docs](https://api.windy.com/map-forecast/docs)
-- **Base URL:** `https://api.windy.com/assets/map-forecast/libBoot.js`
+- [Windy Authentication](https://apis.io/security/windy/windy-authentication/)
+- [Windy Domain Security](https://apis.io/security/windy/windy-domain-security/)
+- [Windy Vulnerability Disclosure](https://apis.io/security/windy/windy-vulnerability-disclosure/)
 
-#### Tags
+#### Plans and pricing (1)
 
-- Weather
-- Maps
-- Leaflet
-- Visualization
-- Embeddable
+Published plans, tiers and prices.
 
-#### Properties
+- [Windy Plans Pricing](https://apis.io/plans/windy/windy-plans-pricing/)
 
-- [Documentation](https://api.windy.com/map-forecast/docs)
-- [Source Code](https://github.com/windycom/API)
-- [OpenAPI](openapi/windy-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+#### Rate limits (1)
 
-### Windy Webcams API
+Published request limits.
 
-A REST API providing access to the world's largest repository of webcams, with list and detail endpoints filterable by location, category, and country, each webcam carrying preview images, timelapse players, and location metadata. Authenticated with an x-windy-api-key header.
+- [Windy Rate Limits](https://apis.io/rate-limits/windy/windy-rate-limits/)
 
-- **Human URL:** [https://api.windy.com/webcams/docs](https://api.windy.com/webcams/docs)
-- **Base URL:** `https://api.windy.com/webcams/api/v3`
+#### FinOps (1)
 
-#### Tags
+What the API costs to run, by operation.
 
-- Webcams
-- Imagery
-- Timelapse
-- Geolocation
+- [Windy Finops](https://apis.io/finops/windy/windy-finops/)
 
-#### Properties
+## Where to find this API
 
-- [Documentation](https://api.windy.com/webcams/docs)
-- [OpenAPI](openapi/windy-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/windy.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/windy.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-## Common Properties
-
-- [GitHub Organization](https://github.com/windycom)
-- [LinkedIn](https://www.linkedin.com/company/windy-com)
 - [Website](https://www.windy.com)
 - [Documentation](https://api.windy.com)
-- [Plans](plans/windy-plans-pricing.yml)
-- [Rate Limits](rate-limits/windy-rate-limits.yml)
-- [Fin Ops](finops/windy-finops.yml)
+- [Blog](https://www.windy.com/blog/)
+- [GitHub](https://github.com/windycom)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 26.5** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 49.3 |
+| Contract governance | 0.0 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 25.0 |
+| Access clarity | 7.9 |
+
+**Agent readiness 17.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/windy/](https://apis.io/providers/windy/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Windy: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/windy/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).

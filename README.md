@@ -1,4 +1,4 @@
-# Windy
+# Windy.com
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Windy.com is a weather visualization platform serving high-resolution forecast models, animated weather maps, and a global webcam network. The Windy API exposes three developer products - a Point Forecast API for multi-model numerical weather data at a coordinate, an embeddable Map Forecast API based on Leaflet, and a Webcams API for the world's largest webcam repository.
+Windy.com is a weather visualization platform offering high‑resolution forecast models, animated weather maps, and the world’s largest network of webcams. It provides developers with three APIs – a Point Forecast API delivering multi‑model numerical weather data for any coordinate, an embeddable Map Forecast API built on Leaflet for interactive maps, and a Webcams API giving access to live webcam imagery worldwide. The service supports freemium access, detailed documentation, and real‑time weather layers for aviation, marine, and outdoor activities.
 
 **Areas:** Weather · Forecast · Maps · Webcams · Visualization
 
-## Windy on APIs.io
+## Windy.com on APIs.io
 
-Everything profiled for Windy is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/windy/](https://apis.io/providers/windy/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Windy.com is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/windy/](https://apis.io/providers/windy/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (2)
 
@@ -85,7 +85,22 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Windy Agentic Access](https://apis.io/agentic-access/windy/windy-agentic-access/)
+- [Windy.com Agentic Access](https://apis.io/agentic-access/windy/windy-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [PointForecastRequest](https://apis.io/schemas/windy/windy-point-forecast-request/)
+- [PointForecastResponse](https://apis.io/schemas/windy/windy-point-forecast-response/)
+- [Webcam](https://apis.io/schemas/windy/windy-webcam/)
+- [WebcamList](https://apis.io/schemas/windy/windy-webcam-list/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Windy Context](https://apis.io/jsonld/windy/windy-context/)
 
 #### Collections (3)
 
@@ -95,31 +110,37 @@ Postman and Open Collection request collections.
 - [Windy Point Forecast API](https://apis.io/collections/windy/open-windy-point-forecast-api/)
 - [Windy Point Forecast Webcams API](https://apis.io/collections/windy/open-windy-webcams-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Windy.com API Rules](https://apis.io/rules/windy/windy-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Windy Authentication](https://apis.io/security/windy/windy-authentication/)
-- [Windy Domain Security](https://apis.io/security/windy/windy-domain-security/)
-- [Windy Vulnerability Disclosure](https://apis.io/security/windy/windy-vulnerability-disclosure/)
+- [Windy.com Authentication](https://apis.io/security/windy/windy-authentication/)
+- [Windy.com Domain Security](https://apis.io/security/windy/windy-domain-security/)
+- [Windy.com Vulnerability Disclosure](https://apis.io/security/windy/windy-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Windy Plans Pricing](https://apis.io/plans/windy/windy-plans-pricing/)
+- [Windy.com Plans Pricing](https://apis.io/plans/windy/windy-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Windy Rate Limits](https://apis.io/rate-limits/windy/windy-rate-limits/)
+- [Windy.com Rate Limits](https://apis.io/rate-limits/windy/windy-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Windy Finops](https://apis.io/finops/windy/windy-finops/)
+- [Windy.com Finops](https://apis.io/finops/windy/windy-finops/)
 
 ## Where to find this API
 
@@ -127,23 +148,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.windy.com)
 - [Documentation](https://api.windy.com)
+- [Pricing](https://api.windy.com/webcams/pricing)
 - [Blog](https://www.windy.com/blog/)
+- [Terms of service](https://api.windy.com/webcams/terms)
 - [GitHub](https://github.com/windycom)
 
 ## API Evangelist rating
 
-**Kin Score 26.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 49.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 55.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 25.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 24.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -154,7 +177,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -166,6 +189,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
 
@@ -175,7 +205,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Windy: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Windy.com: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 

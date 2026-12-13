@@ -151,6 +151,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://api.windy.com/webcams/pricing)
 - [Blog](https://www.windy.com/blog/)
 - [Terms of service](https://api.windy.com/webcams/terms)
+- [Privacy policy](https://account.windy.com/agreements/windy-privacy-policy)
 - [GitHub](https://github.com/windycom)
 
 ## API Evangelist rating
